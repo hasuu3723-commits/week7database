@@ -1,1 +1,1 @@
-# week7database
+# data-base-week-7
